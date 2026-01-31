@@ -1,0 +1,110 @@
+{
+  "name": "Cặp phạm trù Bản chất và Hiện tượng",
+  "children": [
+    {
+      "name": "Khái niệm",
+      "children": [
+        {
+          "name": "Bản chất",
+          "children": [
+            { "name": "Tổng hợp các mặt, mối liên hệ tất nhiên" },
+            { "name": "Ổn định ở bên trong" },
+            { "name": "Quy định sự tồn tại và phát triển" }
+          ]
+        },
+        {
+          "name": "Hiện tượng",
+          "children": [
+            { "name": "Biểu hiện ra bên ngoài của bản chất" },
+            { "name": "Thường xuyên biến đổi" },
+            { "name": "Phong phú và đa dạng" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mối quan hệ biện chứng",
+      "children": [
+        {
+          "name": "Sự thống nhất",
+          "children": [
+            { "name": "Bản chất bộc lộ thông qua hiện tượng" },
+            { "name": "Hiện tượng là biểu hiện của bản chất" },
+            { "name": "Bản chất thay đổi, hiện tượng thay đổi theo" }
+          ]
+        },
+        {
+          "name": "Sự đối lập",
+          "children": [
+            { "name": "Bản chất là cái chung, hiện tượng là cái riêng biệt" },
+            { "name": "Bản chất sâu sắc, hiện tượng phong phú" },
+            { "name": "Bản chất ổn định, hiện tượng biến đổi" },
+            { "name": "Hiện tượng có thể xuyên tạc bản chất" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ý nghĩa phương pháp luận",
+      "children": [
+        {
+          "name": "Nhận thức",
+          "children": [
+            { "name": "Muốn hiểu sự vật phải tìm ra bản chất" },
+            { "name": "Phải thông qua nhiều hiện tượng khác nhau" }
+          ]
+        },
+        {
+          "name": "Hành động",
+          "children": [
+            { "name": "Căn cứ vào bản chất để đánh giá sự vật" },
+            { "name": "Cải tạo sự vật dựa trên thay đổi bản chất" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nội dung vận dụng",
+      "children": [
+        {
+          "name": "“Hiện tượng”",
+          "children": [
+            { "name": "Đi học đủ " },
+            { "name": "Ngồi học lâu" },
+            { "name": "Học sách cả ngày" },
+            { "name": "Nhưng điểm vẫn thấp" }
+          ]
+        },
+        {
+          "name": "“Bản chất”",
+          "children": [
+            { "name": "Học không đúng trọng tâm, không luyện bài" },
+            { "name": "hiểu hời hợt, học để đối phó" },
+            {
+              "name": "Ngược lại, có người học ít hơn nhưng bản chất là học đúng cách",
+              "children": [{ "name": "nên hiệu quả cao" }]
+            }
+          ]
+        },
+
+        {
+          "name": "Câu hỏi suy nghĩ",
+          "children": [
+            {
+              "name": "Hiện tượng “chăm” của bạn có thật sự phản ánh bản chất học hiệu quả không?"
+            },
+            {
+              "name": "Bạn hay bị đánh lừa bởi hiện tượng nào (học dài, highlight nhiều, xem video nhiều?"
+            },
+            {
+              "name": "Bản chất “học giỏi” theo bạn là gì: nhớ nhiều hay hiểu sâu + làm được?"
+            },
+            {
+              "name": "Một thói quen nào nhìn có vẻ tốt nhưng bản chất lại hại?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
